@@ -1,0 +1,22 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAADgAAAAAODt7QAAAAAAAAAAAAAAAAAAAAAAAA0AAAAAAAAADgAAAAAAAA4AAAANAA0AAAAAAAAAAAAAAAAAAAAAAAAAAAANAO3eAAAAAAAAAADeAA0AAAAAAAAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Bread"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAADQ3Q0AAAAAAAAA0A0AAAAA0N3dDQAAAAAN3dANAAAAAN0A3Q0AAAAA3dDdDQAAAAANDdANAAAAAA0N0A0AAADQDQ3dAAAAANDd3d0AAAAA0A0N3QAAAADQ0N3dAAAAAN3Q3Q0NAAAA0N3dDQ0AAADQ3d0ADQAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "BIG"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAO4OiO7uAADsu+t3xusOwExEuy5mvg7AREVE7nLoy7xERETrYsjLTERERORizMRMREVE5HLsxEtERETkcujES0VEVORy6ORLRERE5GLs5EtERETkYuzku1REROtyzOSwRFRE7mLo5LBLRLQuxr4OAOxL63bM6w4AAOwOiO7uAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Burger"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
